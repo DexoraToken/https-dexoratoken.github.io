@@ -1,0 +1,1 @@
+Dexora (DXR) is a community-driven token built on BNB Chain. It focuses on transparency, early-stage opportunity, and long-term sustainable growth. The project is designed to grow with its community from the ground up.
